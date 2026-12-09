@@ -124,24 +124,84 @@
       </div>
       <p class="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg><span data-l="es">El marco muestra el sitio público de Chatmonkey. El panel donde el negocio entrena a sus agentes y atiende sus conversaciones pide cuenta; si quieres verlo, te hago el recorrido en una llamada.</span><span data-l="en">The frame shows Chatmonkey's public site. The dashboard where a business trains its agents and handles its conversations requires an account; if you want to see it, I will walk you through it on a call.</span></p>
 
-      <div class="cards reveal" style="margin-top:28px">
-        <div class="card">
-          <span class="co" data-l="es">Entrenamiento</span><span class="co" data-l="en">Training</span>
-          <h3 data-l="es">Sin árboles de decisión</h3><h3 data-l="en">No decision trees</h3>
-          <p data-l="es">El negocio cuenta qué vende, cómo agenda y qué políticas tiene. El agente responde con eso, y escala a una persona cuando hace falta.</p>
-          <p data-l="en">The business explains what it sells, how it books and what its policies are. The agent answers from that and hands off to a person when needed.</p>
-        </div>
-        <div class="card">
-          <span class="co" data-l="es">Casos de uso</span><span class="co" data-l="en">Use cases</span>
-          <h3 data-l="es">Vender, atender, agendar</h3><h3 data-l="en">Sell, serve, book</h3>
-          <p data-l="es">Un mismo agente cubre ventas, atención al cliente, reservas y soporte, en WhatsApp y en el chat de la web.</p>
-          <p data-l="en">One agent covers sales, customer service, bookings and support, on WhatsApp and in the website chat.</p>
-        </div>
-        <div class="card">
-          <span class="co" data-l="es">Operación</span><span class="co" data-l="en">Operations</span>
-          <h3 data-l="es">CRM omnicanal</h3><h3 data-l="en">Omnichannel CRM</h3>
-          <p data-l="es">Cada conversación, de cualquier canal, queda en un solo lugar con el historial del cliente, para que el equipo retome donde el agente dejó.</p>
-          <p data-l="en">Every conversation, from any channel, lands in one place with the customer's history, so the team picks up where the agent left off.</p>
+      <div class="case">
+        <nav aria-label="Secciones del caso Chatmonkey">
+          <a href="#cm-producto"><span data-l="es">Producto</span><span data-l="en">Product</span></a>
+          <a href="#cm-ux">UX</a>
+          <a href="#cm-decide"><span data-l="es">Sistema de decisiones</span><span data-l="en">Decision system</span></a>
+          <a href="#cm-ds"><span data-l="es">Sistema de diseño</span><span data-l="en">Design system</span></a>
+          <a href="#cm-metricas"><span data-l="es">Métricas</span><span data-l="en">Metrics</span></a>
+          <a href="#cm-apuesta"><span data-l="es">Apuesta de producto</span><span data-l="en">Product bet</span></a>
+        </nav>
+        <div class="body">
+          <div id="cm-producto" class="reveal">
+            <h4 data-l="es">Producto</h4><h4 data-l="en">Product</h4>
+            <p data-l="es">En LatAm la venta pasa por WhatsApp: el cliente pregunta precio, disponibilidad o un turno, y el negocio que tarda en responder pierde la venta. Los bots de árboles de decisión se rompen en cuanto la pregunta sale del guion. Chatmonkey cambia el punto de partida: <strong>el negocio describe cómo opera y el agente responde desde ese conocimiento</strong>, en WhatsApp y en la web, y entrega a una persona lo que no debe resolver solo.</p><p data-l="en">In LatAm, selling happens on WhatsApp: the customer asks for a price, availability or a slot, and the business that answers late loses the sale. Decision-tree bots break as soon as the question leaves the script. Chatmonkey changes the starting point: <strong>the business describes how it operates and the agent answers from that knowledge</strong>, on WhatsApp and the web, handing to a person what it should not resolve alone.</p>
+            <div class="grid-2">
+              <div class="tile"><b data-l="es">Negocio</b><b data-l="en">Business</b><span data-l="es">Describe su operación, revisa conversaciones y corrige respuestas.</span><span data-l="en">Describes its operation, reviews conversations and corrects answers.</span></div>
+              <div class="tile"><b data-l="es">Cliente final</b><b data-l="en">End customer</b><span data-l="es">Pregunta, compra o agenda sin salir de WhatsApp.</span><span data-l="en">Asks, buys or books without leaving WhatsApp.</span></div>
+              <div class="tile"><b data-l="es">Agente de IA</b><b data-l="en">AI agent</b><span data-l="es">Vende, atiende, agenda y da soporte con lo que el negocio le enseñó.</span><span data-l="en">Sells, serves, books and supports with what the business taught it.</span></div>
+              <div class="tile"><b data-l="es">Equipo humano</b><b data-l="en">Human team</b><span data-l="es">Retoma con el historial completo cuando el agente escala.</span><span data-l="en">Picks up with the full history when the agent escalates.</span></div>
+            </div>
+          </div>
+
+          <div id="cm-ux" class="reveal">
+            <h4>UX</h4>
+            <p data-l="es">La decisión central fue <strong>reemplazar el constructor de flujos por una conversación de configuración</strong>. Un dueño de negocio sabe explicar qué vende; no sabe diseñar un diagrama.</p><p data-l="en">The central decision was <strong>to replace the flow builder with a setup conversation</strong>. A business owner knows how to explain what they sell; they do not know how to design a diagram.</p>
+            <ul data-l="es">
+              <li><strong>Listo en minutos:</strong> el onboarding pide lo que un empleado nuevo necesitaría saber (productos, precios, horarios, políticas) y deja al agente probándose antes de publicarlo.</li>
+              <li><strong>Probar antes de encender:</strong> el negocio conversa con su agente como si fuera un cliente y ajusta lo que no le gusta.</li>
+              <li><strong>Una sola bandeja:</strong> WhatsApp y web llegan al mismo lugar, con el historial del cliente y lo que el agente ya hizo.</li>
+              <li><strong>Traspaso visible:</strong> el equipo ve qué conversación lleva el agente, cuál está en pausa y cuál le pasó a una persona, y puede tomarla en un clic.</li>
+              <li><strong>Corregir enseña:</strong> cuando alguien cambia una respuesta, la corrección pasa al conocimiento del agente.</li>
+            </ul>
+            <ul data-l="en">
+              <li><strong>Ready in minutes:</strong> onboarding asks for what a new employee would need to know (products, prices, hours, policies) and leaves the agent testing itself before going live.</li>
+              <li><strong>Test before switching on:</strong> the business chats with its agent as if it were a customer and adjusts what it does not like.</li>
+              <li><strong>One inbox:</strong> WhatsApp and web land in the same place, with the customer's history and what the agent already did.</li>
+              <li><strong>Visible handoff:</strong> the team sees which conversation the agent owns, which is paused and which went to a person, and can take it in one click.</li>
+              <li><strong>Correcting teaches:</strong> when someone changes an answer, the correction feeds the agent's knowledge.</li>
+            </ul>
+          </div>
+
+          <div id="cm-decide" class="reveal">
+            <h4 data-l="es">Sistema de decisiones del agente</h4><h4 data-l="en">The agent's decision system</h4>
+            <p data-l="es">Un agente que vende tiene que saber cuándo no responder. Cada mensaje pasa por la misma secuencia, y la regla es simple: <strong>si la respuesta no está respaldada por lo que el negocio enseñó, o si hay riesgo, decide una persona</strong>.</p><p data-l="en">An agent that sells has to know when not to answer. Every message goes through the same sequence, and the rule is simple: <strong>if the answer is not backed by what the business taught, or if there is risk, a person decides</strong>.</p>
+            <div class="table-wrap"><table class="table">
+              <thead><tr><th>#</th><th data-l="es">Paso</th><th data-l="en">Step</th><th data-l="es">Qué decide</th><th data-l="en">What it decides</th></tr></thead>
+              <tbody>
+                <tr><td>1</td><td><span data-l="es">Entender</span><span data-l="en">Understand</span></td><td><span data-l="es">La intención: preguntar, comprar, agendar, reclamar o pedir soporte</span><span data-l="en">The intent: ask, buy, book, complain or request support</span></td></tr>
+                <tr><td>2</td><td><span data-l="es">Buscar</span><span data-l="en">Look up</span></td><td><span data-l="es">Qué parte del conocimiento del negocio responde, y si existe</span><span data-l="en">Which part of the business knowledge answers it, and whether it exists</span></td></tr>
+                <tr><td>3</td><td><span data-l="es">Actuar</span><span data-l="en">Act</span></td><td><span data-l="es">Responder, cotizar, agendar, enviar un link de pago o pedir un dato</span><span data-l="en">Answer, quote, book, send a payment link or ask for a detail</span></td></tr>
+                <tr><td>4</td><td><span data-l="es">Escalar</span><span data-l="en">Escalate</span></td><td><span data-l="es">Pasa a una persona si no hay respaldo, si es un reclamo o si toca dinero o datos sensibles</span><span data-l="en">Hands to a person if there is no backing, if it is a complaint or if it touches money or sensitive data</span></td></tr>
+                <tr><td>5</td><td><span data-l="es">Registrar</span><span data-l="en">Record</span></td><td><span data-l="es">El resultado de la conversación, para medir y para que el equipo retome</span><span data-l="en">The conversation outcome, to measure it and so the team can pick up</span></td></tr>
+              </tbody>
+            </table></div>
+            <p style="margin-top:14px" data-l="es">Límites que no se negocian: el agente no inventa precios ni políticas, dice que es una IA, respeta el consentimiento de datos personales (Ley 1581) y los horarios de contacto comercial (Ley 2300), y se mantiene como agente de un negocio, que es lo que permiten las reglas de WhatsApp desde enero de 2026.</p><p style="margin-top:14px" data-l="en">Non-negotiable limits: the agent does not invent prices or policies, says it is an AI, respects personal-data consent (Colombia's Law 1581) and commercial contact hours (Law 2300), and stays a business agent, which is what WhatsApp rules allow since January 2026.</p>
+          </div>
+
+          <div id="cm-ds" class="reveal">
+            <h4 data-l="es">Sistema de diseño: la conversación es la interfaz</h4><h4 data-l="en">Design system: the conversation is the interface</h4>
+            <p data-l="es">El producto se lee como un chat, no como un software de call center. Base clara y neutra, la marca en el mono y el wordmark, y el color reservado para lo que pide acción: el estado del agente, un traspaso pendiente, una venta cerrada.</p><p data-l="en">The product reads like a chat, not like call-center software. A light, neutral base, the brand in the monkey mark and the wordmark, and color reserved for what needs action: the agent's status, a pending handoff, a closed sale.</p>
+            <div class="tokens"><span class="tok" data-l="es">tokens semánticos</span><span class="tok" data-l="en">semantic tokens</span><span class="tok" data-l="es">estado del agente: activo · en pausa · escalado</span><span class="tok" data-l="en">agent status: active · paused · escalated</span><span class="tok" data-l="es">burbuja · tarjeta de cliente · línea de tiempo</span><span class="tok" data-l="en">bubble · customer card · timeline</span><span class="tok" data-l="es">canal como etiqueta, no como pantalla</span><span class="tok" data-l="en">channel as a tag, not a screen</span><span class="tok">mobile-first</span></div>
+            <p style="margin-top:14px" data-l="es">Cada componente responde a una pregunta del equipo: ¿quién tiene esta conversación?, ¿qué pidió el cliente?, ¿qué hizo el agente?, ¿qué me toca a mí? Si un componente no responde ninguna, no entra.</p><p style="margin-top:14px" data-l="en">Each component answers a team question: who owns this conversation?, what did the customer ask for?, what did the agent do?, what is on me? If a component answers none, it does not ship.</p>
+          </div>
+
+          <div id="cm-metricas" class="reveal">
+            <h4 data-l="es">Métricas</h4><h4 data-l="en">Metrics</h4>
+            <p data-l="es">La métrica norte no es cuántos mensajes responde el agente, sino <strong>cuántas conversaciones terminan en una venta o una reserva</strong>. Las demás sirven para explicar esa.</p><p data-l="en">The north-star metric is not how many messages the agent answers but <strong>how many conversations end in a sale or a booking</strong>. The rest explain that one.</p>
+            <div class="grid-2">
+              <div class="tile"><b data-l="es">Resolución sin humano</b><b data-l="en">Resolved without a human</b><span data-l="es">Qué parte de las conversaciones cierra el agente, sin bajar la satisfacción.</span><span data-l="en">Share of conversations the agent closes, without lowering satisfaction.</span></div>
+              <div class="tile"><b data-l="es">Primera respuesta</b><b data-l="en">First response</b><span data-l="es">Segundos, a cualquier hora: ahí se gana o se pierde la venta.</span><span data-l="en">Seconds, at any hour: that is where the sale is won or lost.</span></div>
+              <div class="tile"><b data-l="es">Traspasos</b><b data-l="en">Handoffs</b><span data-l="es">Cuántas escalan y por qué; cada motivo repetido es conocimiento que falta.</span><span data-l="en">How many escalate and why; every repeated reason is missing knowledge.</span></div>
+              <div class="tile"><b data-l="es">Costo por conversación resuelta</b><b data-l="en">Cost per resolved conversation</b><span data-l="es">Modelo más mensajes de WhatsApp, frente a lo que paga el cliente.</span><span data-l="en">Model plus WhatsApp messages, against what the customer pays.</span></div>
+            </div>
+          </div>
+
+          <div id="cm-apuesta" class="reveal">
+            <h4 data-l="es">Apuesta de producto</h4><h4 data-l="en">Product bet</h4>
+            <p data-l="es">Desde junio de 2026 Meta ofrece gratis su propio agente dentro de WhatsApp, así que responder bien deja de ser diferencial. La apuesta de Chatmonkey es la capa que ese agente no cubre: <strong>conectarse con el stock, los pedidos y el cobro del negocio, y demostrar cuánto vendió cada conversación</strong>. Es la diferencia entre un piloto que consigue aplausos y un resultado que consigue presupuesto.</p><p data-l="en">Since June 2026 Meta has offered its own agent inside WhatsApp for free, so answering well is no longer a differentiator. Chatmonkey's bet is the layer that agent does not cover: <strong>connecting to the business's stock, orders and payments, and proving how much each conversation sold</strong>. It is the difference between a pilot that wins applause and a result that wins budget.</p>
+          </div>
         </div>
       </div>
     </div>
