@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plan de producto para Onde · Propuesta de Pablo Ramírez</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Presentación de diapositivas en español con la propuesta de un candidato a líder de producto para una empresa de eventos corporativos. Se pasa con las flechas o los botones y recorre diagnóstico, tesis de crecimiento, plan de 17 semanas, roadmap, forma de trabajo y preguntas. Fondo blanco, tipografía Inter y acento naranja.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#111;--ink2:#141618;--mute:#585c60;--line:#e8e6e1;--soft:#f7f5f1;--acc:#e94501;--acc-soft:#fdece4;--amber:#f6c66a;--plum:#7b3fa0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#fff;color:var(--ink);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+#deck{display:flex;height:100%;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
+#deck::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;min-width:0;height:100%;scroll-snap-align:start;display:grid;place-items:center;overflow:hidden;position:relative}
+.stage{width:80em;height:45em;font-size:min(1.25vw,2.2222vh);padding:3.4em 4.2em 3.6em;display:flex;flex-direction:column;position:relative}
+.eyebrow{font-size:.82em;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin-bottom:1.3em}
+h1{font-size:4.6em;font-weight:400;letter-spacing:-.045em;line-height:1.04}
+h2{font-size:2.75em;font-weight:400;letter-spacing:-.04em;line-height:1.1;max-width:24em}
+h1 b,h2 b{font-weight:600;color:var(--acc)}
+h3{font-size:1.18em;font-weight:600;letter-spacing:-.02em;line-height:1.2;color:var(--ink2)}
+p,li,td,th{font-size:1em;line-height:1.45;color:var(--mute)}
+.lead{font-size:1.3em;line-height:1.45;max-width:36em;margin-top:1em}
+.body{flex:1;display:flex;flex-direction:column;justify-content:center;min-height:0;margin-top:1.6em}
+.grid{display:grid;gap:1.1em}.c2{grid-template-columns:repeat(2,1fr)}.c3{grid-template-columns:repeat(3,1fr)}.c4{grid-template-columns:repeat(4,1fr)}
+.card{border:1px solid var(--line);border-radius:1.25em;padding:1.35em 1.4em;background:#fff}
+.card p{margin-top:.5em;font-size:1.04em}
+.num{font-size:.8em;font-weight:600;color:var(--acc);letter-spacing:.06em;margin-bottom:.9em;display:block}
+.pill{display:inline-block;border:1px solid var(--line);border-radius:99em;padding:.35em .95em;font-size:.82em;font-weight:500;color:var(--ink);background:#fff;white-space:nowrap}
+.pill.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.soft{background:var(--soft);border-color:transparent}
+.foot{position:absolute;left:5.4em;right:5.4em;bottom:1.9em;display:flex;justify-content:space-between;font-size:.78em;color:#9a9da0}
+.glow::before,.glow::after{content:"";position:absolute;border-radius:50%;filter:blur(5em);opacity:.4;pointer-events:none}
+.glow::before{width:34em;height:34em;right:-8em;top:-10em;background:var(--amber)}
+.glow::after{width:26em;height:26em;right:6em;bottom:-14em;background:var(--plum);opacity:.2}
+.stage>*:not(.foot){position:relative}
+.foot span:last-child{display:none}
+table{border-collapse:collapse;width:100%}
+th{text-align:left;font-size:.76em;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#9a9da0;padding:0 1em .7em 0}
+td{padding:.7em 1em .7em 0;border-top:1px solid var(--line);font-size:1.08em;vertical-align:top}
+td:first-child{color:var(--ink);font-weight:600;white-space:nowrap}
+nav{position:fixed;right:1.2rem;bottom:1rem;display:flex;align-items:center;gap:.5rem;font-size:13px;color:var(--mute);z-index:5}
+nav button{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--ink);font-size:16px;cursor:pointer}
+nav button:hover{border-color:var(--acc);color:var(--acc)}
+#bar{position:fixed;left:0;top:0;height:3px;background:var(--acc);width:0;z-index:5;transition:width .25s}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<main id="deck">
+
+<!-- 1 Portada -->
+<section class="slide"><div class="stage glow" style="justify-content:center">
+  <div class="eyebrow">Propuesta de producto · Diciembre 2026</div>
+  <h1>El producto de Onde,<br><b>resuelto.</b></h1>
+  <p class="lead">Cómo aporta producto al 10X de aquí a abril de 2027: diagnóstico, tesis, plan a abril y forma de trabajo.</p>
+  <div style="margin-top:2.6em;display:flex;gap:.6em;align-items:center">
+    <span class="pill on">Pablo Ramírez · Candidato a liderar Producto</span>
+    <span class="pill">Preparado para Sneider</span>
+  </div>
+  <div class="foot"><span>Propuesta de un candidato. No es un documento oficial de Onde.</span><span>01</span></div>
+</div></section>
+
+<!-- 2 Mensaje -->
+<section class="slide"><div class="stage">
+  <div class="eyebrow">La idea central</div>
+  <h2>Onde no crece 10X contratando diez veces más operación. Crece si cada persona <b>cotiza y coordina muchos más eventos.</b></h2>
+  <div class="body"><div class="grid c3">
+    <div class="card"><span class="num">01</span><h3>Ownership</h3><p>Respondo por el resultado del producto, no por entregar tickets.</p></div>
+    <div class="card"><span class="num">02</span><h3>Estructura y palabra</h3><p>Backlog real, prioridad con argumentos y fechas estimadas con tech que se cumplen.</p></div>
+    <div class="card"><span class="num">03</span><h3>Un plan para Onde</h3><p>En la primera semana: embudo medido, backlog único y roadmap a abril con fechas acordadas.</p></div>
+  </div></div>
+  <div class="foot"><span>Plan de producto para Onde</span><span>02</span></div>
+</div></section>
+
+<!-- 3 Lo que entendí -->
+<section class="slide"><div class="stage">
+  <div class="eyebrow">Lo que entendí de Onde</div>
+  <h2>Un orquestador de eventos corporativos: de la idea a la experiencia, <b>con un solo contrato y una sola factura.</b></h2>
+  <div class="body">
+    <div class="grid c3" style="margin-bottom:1.1em">
+      <div class="card soft"><h1 style="font-size:3.4em">3</h1><p>propuestas a la medida por solicitud</p></div>
+      <div class="card soft"><h1 style="font-size:3.4em">48 h</h1><p>hábiles para enviar la propuesta</p></div>
+      <div class="card soft"><h1 style="font-size:3.4em">50%</h1><p>de anticipo al aceptar; saldo antes del evento</p></div>
+    </div>
+    <div class="grid c3">
+      <div class="card"><h3>Ingreso</h3><p>Un fee visible, aparte del precio de los proveedores.</p></div>
+      <div class="card"><h3>Oferta</h3><p>Lugares, experiencias y servicios verificados antes de mostrarse.</p></div>
+      <div class="card"><h3>Mercados</h3><p>Colombia y Estados Unidos, que se vuelve el foco del producto.</p></div>
+    </div>
+  </div>
+  <div class="foot"><span>Fuente: sitio, términos y vacante publicados por Onde</span><span>03</span></div>
+</div></section>
+
+<!-- 4 Observaciones -->
+<section class="slide"><div class="stage">
+  <div class="eyebrow">Recorrí el producto como cliente</div>
+  <h2>Cinco cosas que vi y <b>por qué importan para crecer.</b></h2>
+  <div class="body"><table>
+    <tr><th>Lo que vi</th><th>Por qué importa</th></tr>
+    <tr><td>Proveedores y referidos entran por un chat de WhatsApp</td><td>La oferta crece a la velocidad de una bandeja de chat, sin datos estructurados.</td></tr>
+    <tr><td>El formulario en inglés abre con +57 y COP</td><td>Fricción para el cliente de Estados Unidos, el mercado foco.</td></tr>
+    <tr><td>Cerca de 20 campos en una sola página</td><td>Posible abandono. Hay que medirlo antes de tocarlo.</td></tr>
+    <tr><td>Sin casos, rangos de precio ni catálogo</td><td>El cliente no se autocalifica: toda solicitud consume tiempo de operaciones.</td></tr>
+    <tr><td>La propuesta se acepta por correo, WhatsApp o plataforma</td><td>Un cierre repartido en tres canales es difícil de medir y acelerar.</td></tr>
+  </table></div>
+  <div class="foot"><span>Observaciones desde afuera, sin datos internos. Sirven para abrir la conversación.</span><span>04</span></div>
+</div></section>
+
+<!-- 5 Tesis -->
+<section class="slide"><div class="stage">
+  <div class="eyebrow">Tesis</div>
+  <h2>El ingreso es un embudo. <b>La restricción es la capacidad de operaciones.</b></h2>
+  <div class="body">
+    <div style="display:flex;flex-wrap:wrap;gap:.6em;align-items:center;font-size:1.15em">
+      <span class="pill">Solicitudes calificadas</span><span>×</span>
+      <span class="pill">% con propuesta a tiempo</span><span>×</span>
+      <span class="pill">% propuesta → anticipo</span><span>×</span>
+      <span class="pill">Ticket</span><span>×</span>
+      <span class="pill">% fee</span><span>=</span>
+      <span class="pill on">Ingreso por fee</span>
+    </div>
+    <div class="card soft" style="margin-top:1.8em">
+      <h3>Lo que hoy manda sobre todo lo demás</h3>
+      <p style="font-size:1.15em">Eventos que puede cotizar y coordinar cada persona de operaciones por semana. Diez veces más solicitudes con dos personas rompe la promesa de 48 horas.</p>
+    </div>
+    <p style="margin-top:1.4em">Primera pregunta de la reunión: <b style="color:var(--ink)">¿10X de qué, y desde qué base?</b> La respuesta cambia el orden del roadmap.</p>
+  </div>
+  <div class="foot"><span>Hipótesis de candidato. Se valida en la primera semana con datos reales.</span><span>05</span></div>
+</div></section>
+
+<!-- 6 Palancas -->
+<section class="slide"><div class="stage">
+  <div class="eyebrow">Tres palancas de producto</div>
+  <h2>En orden de apuesta: <b>cotizar más rápido, cerrar más, escalar la oferta.</b></h2>
+  <div class="body"><div class="grid c3">
+    <div class="card"><span class="num">01</span><h3>Capacidad de cotización</h3><p>Brief estructurado, base de proveedores con precios y condiciones, propuesta armada con IA y revisada por una persona.</p></div>
+    <div class="card"><span class="num">02</span><h3>Conversión a anticipo</h3><p>Propuesta en una página web, con aceptación y pago en el mismo flujo, y seguimiento automático durante su vigencia.</p></div>
+    <div class="card"><span class="num">03</span><h3>Oferta que escala sola</h3><p>Alta de proveedores por formulario y solicitudes de cotización que el proveedor responde sin que alguien lo persiga.</p></div>
+  </div>
+  <p style="margin-top:1.5em"><b style="color:var(--ink)">Lo que no propongo antes de abril:</b> marketplace de autoservicio completo, app móvil o rediseño del sitio. No mueven la restricción de hoy.</p></div>
+  <div class="foot"><span>Plan de producto para Onde</span><span>06</span></div>
+</div></section>
+
+<!-- 7 Plan -->
+<section class="slide"><div class="stage">
+  <div class="eyebrow">Plan a abril · 23 de diciembre al 30 de abril</div>
+  <h2>Cuatro fases. Cada una termina en <b>un hito que se puede verificar.</b></h2>
+  <div class="body">
+    <div class="grid c4">
+      <div class="card"><span class="num">01 · 23–30 DIC</span><h3>Diagnóstico</h3><p>Embudo medido<br>Backlog único<br>Roadmap con fechas</p></div>
+      <div class="card"><span class="num">02 · 4 ENE–19 FEB</span><h3>Cotizar más rápido</h3><p>Brief estructurado<br>Base de proveedores<br>Propuesta asistida</p></div>
+      <div class="card"><span class="num">03 · 22 FEB–19 MAR</span><h3>Cerrar más</h3><p>Propuesta web<br>Aceptar y pagar anticipo<br>Seguimiento automático</p></div>
+      <div class="card"><span class="num">04 · 22 MAR–30 ABR</span><h3>Escalar la oferta</h3><p>Alta de proveedores<br>Cotización sin chat<br>Listo para EE. UU.</p></div>
+    </div>
+    <div class="grid c4" style="margin-top:.9em;text-align:center">
+      <div><span class="pill on">30 dic</span><p style="margin-top:.5em;font-size:.9em">Roadmap acordado</p></div>
+      <div><span class="pill on">19 feb</span><p style="margin-top:.5em;font-size:.9em">Operaciones cotiza en la herramienta</p></div>
+      <div><span class="pill on">19 mar</span><p style="margin-top:.5em;font-size:.9em">Primer anticipo pagado en línea</p></div>
+      <div><span class="pill on">30 abr</span><p style="margin-top:.5em;font-size:.9em">Revisión del 10X</p></div>
+    </div>
+  </div>
+  <div class="foot"><span>Escenario hipotético: ingreso el miércoles 23 de diciembre. El diagnóstico en una semana exige acceso a datos y a operaciones desde el primer día.</span><span>07</span></div>
+</div></section>
+
+<!-- 8 Entregables -->
+<section class="slide"><div class="stage">
+  <div class="eyebrow">Compromisos con fecha</div>
+  <h2>Supongamos que ingreso el 23 de diciembre. <b>La primera semana la comprometo yo; lo demás se estima con Camilo.</b></h2>
+  <div class="body"><table>
+    <tr><th>Fecha</th><th>Entregable</th><th>Cómo se verifica</th></tr>
+    <tr><td>28 dic</td><td>Embudo actual medido y proceso de cotización mapeado con operaciones</td><td>Tablero de las últimas 8 semanas y una página validada por operaciones</td></tr>
+    <tr><td>30 dic</td><td>Backlog único priorizado y roadmap a abril</td><td>Sesión de aprobación con Sneider, Adelaida y Camilo</td></tr>
+    <tr><td>15 ene</td><td>Primera mejora en producción que ahorra tiempo a operaciones</td><td>Operaciones la usa en solicitudes reales</td></tr>
+    <tr><td>19 feb</td><td>Cotización asistida funcionando</td><td>Tiempo mediano de propuesta, antes y después</td></tr>
+    <tr><td>19 mar</td><td>Propuesta web con aceptación y anticipo</td><td>Primer anticipo pagado dentro del flujo</td></tr>
+    <tr><td>30 abr</td><td>Alta de proveedores y cotización sin chat manual</td><td>Resultados contra la meta del 10X</td></tr>
+  </table></div>
+  <div class="foot"><span>Un deadline que no se va a cumplir es malo para todos. Prefiero prometer menos y cumplir.</span><span>08</span></div>
+</div></section>
+
+<!-- 9 Roadmap -->
+<section class="slide"><div class="stage">
+  <div class="eyebrow">Roadmap</div>
+  <h2>Cada iniciativa nombra <b>la métrica que debe mover.</b></h2>
+  <div class="body"><div class="grid c3" style="align-items:stretch">
+    <div class="card"><span class="pill on">Ahora · ene–feb</span>
+      <p style="margin-top:1em"><b style="color:var(--ink)">Instrumentar el embudo</b><br>Existe línea base</p>
+      <p><b style="color:var(--ink)">Brief estructurado</b><br>Tiempo a primera propuesta</p>
+      <p><b style="color:var(--ink)">Base de proveedores</b><br>Tiempo a primera propuesta</p>
+      <p><b style="color:var(--ink)">Propuesta asistida por IA</b><br>Propuestas por persona por semana</p></div>
+    <div class="card"><span class="pill">Después · feb–abr</span>
+      <p style="margin-top:1em"><b style="color:var(--ink)">Propuesta web con anticipo</b><br>Conversión de propuesta a anticipo</p>
+      <p><b style="color:var(--ink)">Seguimiento automático</b><br>Conversión de propuesta a anticipo</p>
+      <p><b style="color:var(--ink)">Alta y cotización de proveedores</b><br>Tiempo de respuesta del proveedor</p>
+      <p><b style="color:var(--ink)">Ajustes para Estados Unidos</b><br>Conversión del formulario en EE. UU.</p></div>
+    <div class="card soft"><span class="pill">Más adelante · mayo +</span>
+      <p style="margin-top:1em"><b style="color:var(--ink)">Precotización instantánea</b><br>Solicitudes atendidas sin operación</p>
+      <p><b style="color:var(--ink)">Cuenta de cliente y recompra</b><br>Recompra a 90 días</p></div>
+  </div></div>
+  <div class="foot"><span>Adelaida decide qué problemas valen la pena. Yo llevo ese criterio a alcance, orden y fechas.</span><span>09</span></div>
+</div></section>
+
+<!-- 10 Métricas -->
+<section class="slide"><div class="stage">
+  <div class="eyebrow">Medición</div>
+  <h2>Un tablero desde la semana 1, <b>visible para todo el equipo.</b></h2>
+  <div class="body"><div class="grid c3">
+    <div class="card"><h3>Resultado</h3><p>Eventos confirmados e ingreso por fee, por semana y por país.</p></div>
+    <div class="card"><h3>Embudo</h3><p>Solicitudes calificadas, % con propuesta en 48 h, conversión a anticipo, ticket.</p></div>
+    <div class="card"><h3>Capacidad</h3><p>Tiempo mediano a primera propuesta. Propuestas y eventos por persona de operaciones.</p></div>
+    <div class="card"><h3>Oferta</h3><p>Proveedores activos por ciudad y categoría. Tiempo de respuesta del proveedor.</p></div>
+    <div class="card"><h3>Calidad</h3><p>Satisfacción después del evento, incidentes con proveedores y recompra.</p></div>
+    <div class="card"><h3>Entrega de producto</h3><p>Compromisos del sprint cumplidos sobre prometidos.</p></div>
+  </div></div>
+  <div class="foot"><span>Plan de producto para Onde</span><span>10</span></div>
+</div></section>
+
+<!-- 11 Cómo trabajo -->
+<section class="slide"><div class="stage">
+  <div class="eyebrow">Cómo trabajo</div>
+  <h2>Que tech nunca tenga que adivinar qué construir, y que el CEO sepa siempre <b>qué sale y cuándo.</b></h2>
+  <div class="body"><div class="grid c4">
+    <div class="card"><span class="num">01</span><h3>Un solo backlog</h3><p>Todo pedido entra por un lugar, con problema, usuario, métrica y evidencia.</p></div>
+    <div class="card"><span class="num">02</span><h3>Prioridad con argumentos</h3><p>Impacto, confianza y esfuerzo. Cada "todavía no" queda escrito con su razón.</p></div>
+    <div class="card"><span class="num">03</span><h3>Especificaciones sin huecos</h3><p>Flujos, reglas, casos borde y criterios de aceptación, revisados por tech antes de construir.</p></div>
+    <div class="card"><span class="num">04</span><h3>Fechas que se cumplen</h3><p>Estima quien construye, en piezas de uno o dos días. Los riesgos se avisan el mismo día.</p></div>
+  </div></div>
+  <div class="foot"><span>Compromiso firme a dos semanas, rango para el mes, orden sin fecha para el trimestre.</span><span>11</span></div>
+</div></section>
+
+<!-- 12 Ritmo -->
+<section class="slide"><div class="stage">
+  <div class="eyebrow">Ritmo semanal</div>
+  <h2>Cinco momentos fijos. <b>Nadie tiene que preguntar "¿en qué va eso?".</b></h2>
+  <div class="body"><table>
+    <tr><th>Momento</th><th>Qué pasa</th><th>Quién</th></tr>
+    <tr><td>Lunes · 30 min</td><td>Planeación: qué entra, qué no y por qué</td><td>Producto, tech, diseño</td></tr>
+    <tr><td>Diario · 10 min</td><td>Bloqueos, en vivo o por escrito</td><td>Producto, tech</td></tr>
+    <tr><td>Miércoles · 30 min</td><td>Operaciones cuenta qué dolió esta semana</td><td>Producto, operaciones</td></tr>
+    <tr><td>Viernes · 30 min</td><td>Demo de lo que quedó en producción</td><td>Todo el equipo</td></tr>
+    <tr><td>Viernes</td><td>Reporte escrito: prometido, entregado, métricas, riesgos y decisiones</td><td>Para Sneider y Adelaida</td></tr>
+  </table></div>
+  <div class="foot"><span>Plan de producto para Onde</span><span>12</span></div>
+</div></section>
+
+<!-- 13 Comunicación -->
+<section class="slide"><div class="stage">
+  <div class="eyebrow">Comunicación</div>
+  <h2>Cada persona recibe lo que necesita <b>para decidir lo suyo.</b></h2>
+  <div class="body"><div class="grid c3">
+    <div class="card"><h3>Sneider · CEO</h3><p>Reporte cada viernes y 30 minutos quincenales. Decisiones con opciones, costo y recomendación.</p></div>
+    <div class="card"><h3>Adelaida · Visión</h3><p>Una hora semanal para clasificar ideas: experimento, por validar o listo para construir.</p></div>
+    <div class="card"><h3>Camilo · CTO</h3><p>Especificaciones revisadas antes de construir y prioridad estable durante el sprint.</p></div>
+    <div class="card"><h3>Paola · Diseño</h3><p>Problema y restricciones claros. Diseño una fase adelante de tech.</p></div>
+    <div class="card"><h3>Operaciones</h3><p>Media hora los miércoles y una jornada al mes trabajando a su lado.</p></div>
+    <div class="card"><h3>Finanzas</h3><p>Revisión mensual y siempre que una funcionalidad toque pagos o facturación.</p></div>
+  </div>
+  <p style="margin-top:1.3em"><span class="pill">Escrito primero</span> <span class="pill">Malas noticias temprano</span> <span class="pill">Desacuerdo con método: opciones al CEO, y lo decidido se ejecuta como propio</span></p></div>
+  <div class="foot"><span>Plan de producto para Onde</span><span>13</span></div>
+</div></section>
+
+<!-- 14 Decisiones -->
+<section class="slide"><div class="stage">
+  <div class="eyebrow">Cómo decido</div>
+  <h2>La evidencia que exijo depende de <b>cuánto cuesta equivocarse</b>, no de cuántos datos haya.</h2>
+  <div class="body"><div class="grid c2">
+    <div class="card"><span class="num">POCOS DATOS · REVERSIBLE</span><h3>Decido rápido y pequeño</h3><p>Defino antes qué señal me haría echar atrás. Ejemplo: el orden de los campos del formulario.</p></div>
+    <div class="card"><span class="num">POCOS DATOS · DIFÍCIL DE DESHACER</span><h3>Compro evidencia barata</h3><p>Cinco entrevistas, un prototipo o el servicio hecho a mano para diez casos antes de construir.</p></div>
+    <div class="card"><span class="num">MUCHOS DATOS</span><h3>El dato dice dónde, el usuario dice por qué</h3><p>Embudo, cohortes y segmentos por tipo de evento, ciudad y canal de origen.</p></div>
+    <div class="card"><span class="num">DATOS INSUFICIENTES O CONTRADICTORIOS</span><h3>Lo digo y elijo lo más fácil de revertir</h3><p>Con el volumen actual, una prueba A/B tardaría meses. Mejor antes y después con lectura cualitativa.</p></div>
+  </div></div>
+  <div class="foot"><span>Cada decisión queda escrita con su apuesta y la señal que la invalidaría.</span><span>14</span></div>
+</div></section>
+
+<!-- 15 IA -->
+<section class="slide"><div class="stage">
+  <div class="eyebrow">IA en el producto</div>
+  <h2>La IA redacta, busca y arma. <b>Una persona revisa lo que compromete precio, disponibilidad o contrato.</b></h2>
+  <div class="body"><div class="grid c3">
+    <div class="card"><span class="pill on">Trabaja sola</span><p style="margin-top:1em">Leer formulario y adjuntos y armar la ficha del evento.</p><p>Detectar información faltante y pedirla.</p><p>Buscar proveedores por ciudad, capacidad y presupuesto.</p></div>
+    <div class="card"><span class="pill">Propone, una persona aprueba</span><p style="margin-top:1em">Elegir proveedores y armar las tres opciones.</p><p>Redactar mensajes a clientes y proveedores.</p><p>Responder dudas sobre la propuesta.</p></div>
+    <div class="card soft"><span class="pill">No actúa</span><p style="margin-top:1em">Confirmar precios o disponibilidad al cliente.</p><p>Aceptar condiciones, contratar o mover dinero.</p><p>Resolver incidentes el día del evento.</p></div>
+  </div></div>
+  <div class="foot"><span>La frontera se mueve con evidencia, tipo de evento por tipo de evento.</span><span>15</span></div>
+</div></section>
+
+<!-- 16 Herramientas -->
+<section class="slide"><div class="stage">
+  <div class="eyebrow">Herramientas</div>
+  <h2>Una herramienta por función. <b>Primero pregunto qué usa hoy el equipo.</b></h2>
+  <div class="body"><div class="grid c4">
+    <div class="card"><h3>Backlog y roadmap</h3><p>Linear</p></div>
+    <div class="card"><h3>Especificaciones y decisiones</h3><p>Un solo espacio de documentos</p></div>
+    <div class="card"><h3>Diseño</h3><p>Figma, donde ya trabajan Adelaida y Paola</p></div>
+    <div class="card"><h3>Medición de producto</h3><p>PostHog: embudos, sesiones, banderas y encuestas</p></div>
+    <div class="card"><h3>Tablero de negocio</h3><p>Metabase o Looker Studio sobre la base de datos</p></div>
+    <div class="card"><h3>Prototipos</h3><p>Claude Design, Lovable, v0 o Figma Make</p></div>
+    <div class="card"><h3>Descubrimiento</h3><p>Entrevistas grabadas, con transcripción y síntesis</p></div>
+    <div class="card"><h3>Demos asíncronas</h3><p>Video corto grabado</p></div>
+  </div></div>
+  <div class="foot"><span>Uso IA a diario. El criterio y la responsabilidad por la decisión siguen siendo míos.</span><span>16</span></div>
+</div></section>
+
+<!-- 17 Referentes -->
+<section class="slide"><div class="stage">
+  <div class="eyebrow">Referentes</div>
+  <h2>Los mejor financiados combinan IA con equipo humano. <b>La ventaja está en la oferta local y la operación.</b></h2>
+  <div class="body"><div class="grid c2">
+    <div class="card"><span class="num">NABOO · PARÍS</span><h3>Serie B de USD 70 millones y sede en Nueva York</h3><p>Precotización instantánea con IA más un experto por proyecto. Es el estándar al que apuntar después de abril.</p></div>
+    <div class="card"><span class="num">BOOMPOP · ESTADOS UNIDOS</span><h3>Ronda de USD 41 millones y agencia interna</h3><p>Su equipo alimenta la base de lugares y proveedores. Primero la base bien estructurada, después la automatización.</p></div>
+  </div>
+  <p style="margin-top:1.4em">Pregunta abierta: ¿en qué segmento de Estados Unidos gana Onde frente a competidores con mucho más capital?</p></div>
+  <div class="foot"><span>Fuentes: The Next Web y Lightspeed (feb. 2026), Business Wire (nov. 2025)</span><span>17</span></div>
+</div></section>
+
+<!-- 18 Preguntas -->
+<section class="slide"><div class="stage">
+  <div class="eyebrow">Preguntas para Sneider</div>
+  <h2>Cinco respuestas que <b>definen el plan.</b></h2>
+  <div class="body"><table>
+    <tr><td>01</td><td style="color:var(--ink);font-size:1.4em;letter-spacing:-.02em">¿Qué número exacto se multiplica por diez a abril, y desde qué base?</td></tr>
+    <tr><td>02</td><td style="color:var(--ink);font-size:1.4em;letter-spacing:-.02em">¿Cuánto del crecimiento esperas de Colombia y cuánto de Estados Unidos?</td></tr>
+    <tr><td>03</td><td style="color:var(--ink);font-size:1.4em;letter-spacing:-.02em">Si mañana llega el triple de solicitudes, ¿qué se rompe primero?</td></tr>
+    <tr><td>04</td><td style="color:var(--ink);font-size:1.4em;letter-spacing:-.02em">¿Qué tendría que pasar en 90 días para que digas "fue la contratación correcta"?</td></tr>
+    <tr><td>05</td><td style="color:var(--ink);font-size:1.4em;letter-spacing:-.02em">Cuando Adelaida, Camilo y yo no coincidamos en una prioridad, ¿cómo te lo llevamos?</td></tr>
+  </table></div>
+  <div class="foot"><span>Plan de producto para Onde</span><span>18</span></div>
+</div></section>
+
+<!-- 19 Cierre -->
+<section class="slide"><div class="stage glow" style="justify-content:center">
+  <div class="eyebrow">Primera semana</div>
+  <h1>Embudo medido.<br>Backlog único.<br><b>Roadmap con fechas.</b></h1>
+  <p class="lead">Me comprometo con resultados, no con actividad. Empecemos.</p>
+  <div style="margin-top:2.4em"><span class="pill on">Pablo Ramírez · Candidato a liderar Producto</span></div>
+  <div class="foot"><span>Propuesta de un candidato. No es un documento oficial de Onde.</span><span>19</span></div>
+</div></section>
+
+</main>
+<nav aria-label="Navegación"><button id="prev" aria-label="Anterior">←</button><span id="count">1 / 19</span><button id="next" aria-label="Siguiente">→</button></nav>
+<script>
+const deck=document.getElementById('deck'),slides=[...deck.children],bar=document.getElementById('bar'),count=document.getElementById('count');
+const cur=()=>Math.round(deck.scrollLeft/deck.clientWidth);
+const go=i=>{i=Math.max(0,Math.min(slides.length-1,i));deck.scrollTo({left:i*deck.clientWidth,behavior:'smooth'})};
+const upd=()=>{const i=cur();count.textContent=(i+1)+' / '+slides.length;bar.style.width=((i+1)/slides.length*100)+'%'};
+deck.addEventListener('scroll',upd,{passive:true});addEventListener('resize',()=>deck.scrollTo({left:cur()*deck.clientWidth}));
+document.getElementById('prev').onclick=()=>go(cur()-1);document.getElementById('next').onclick=()=>go(cur()+1);
+addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();go(cur()+1)}else if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();go(cur()-1)}else if(e.key==='Home')go(0);else if(e.key==='End')go(slides.length-1)});
+upd();
+</script>
+</body>
+</html>
